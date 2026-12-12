@@ -1,0 +1,13 @@
+{
+  "name": "anhedonia-spotlight-short",
+  "version": "1.0.0",
+  "description": "1080x1920 30fps 58s 3D Spotlight Toon + Neon HUD explainer video on Anhedonia",
+  "type": "module",
+  "scripts": {
+    "render": "node render.js"
+  },
+  "dependencies": {
+    "playwright": "^1.50.0",
+    "three": "^0.186.0"
+  }
+}
